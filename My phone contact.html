@@ -28,7 +28,7 @@
         <div class="container">
 
             <h1 class="md-1">My phone contact</h1>
-            <p class="text-muted md-4">Introduction tojs objects</p>
+            <p class="text-muted md-4">Introduction to js objects</p>
         
 
         <div class="card shadow-sm mb-3" style="max-width: 400px;">
@@ -66,18 +66,41 @@
             </div>
          </div>
 
-                                                
-
-
-
-
-
-
-
-
-         
+         <div class="card shadow-sm" style="max-width: 400px;">
+            <div class="card-body">
+                <h6 style="color: #FF5A43;">Javascipts objects used</h6>
+                <pre id="codeDisplay" class="bg-light p-3 rounded border mb-0"></pre>
+            </div>
+         </div>
+           
         </div>
+    <script>
 
+        var myContact = {
+            name:"Ritwik Jais",
+            phone: "9008542363",
+            school: "Orchids international school",
+            city: "Bangalore",
+        };
+
+        var nameEL = document.getElementById("name");
+        var phoneEL = document.getElementById("phone")
+        nameEL.textContent = myContact.name;
+        phoneEL.textContent = myContact.phone;
+
+        var schoolEL = document.getElementById("school");
+        var cityEL = document.getElementById("city");
+        schoolEL.textContent = myContact.school;
+        cityEL.textContent = myContact.city;
+
+        var codeEL = document.getElementById("codeDisplay");
+        codeEL.textContent =  'var myContact = {\n'+
+                'name: "Ritwik Jais",\n'+
+                'phone: "9008542363",\n'+
+                'school: "Orchids international school",\n'+
+                'city: "Bangalore",\n'+
+    '};';
+    </script>
 
         
 
