@@ -8,10 +8,17 @@
         <script>
             var text = "";
             var i;
-            for (i=0, i<10; i++) {
-                text+= [i] +  "<br>";
+            for (i=1; i<10; i++) {
+                text+= i +  "<br>";
             }
 
+            document.getElementById("numbers").innerHTML= text;
+              var randomNumber= Math.floor(Math.random()*100);
+            document.getElementById("random").innerHTML = "The random number is " + randomNumber;
+              
+
+            var today = new Date().getDay();
+            document.getElementById("day").innerHTML= "Today's day number is" + today + " (0 is sunday)";
             
         </script>
     </body>
