@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+
+            body {
+                background-color: aquamarine;
+            }
+            button {
+                background-color: blue;
+                color: aqua;
+                font-weight: bold;
+            }
+
+            p {
+                color: coral;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: 20px;
+            }
+        </style>
+    </head>
+    <body>
+    <h1>Division of 2 numbers</h1>
+    <p>24 divided by 6 is</p>
+    <button onclick="showResults()">Show results</button>
+    <p id="results"></p>
+    </body>
+
+    <script>
+        var a = 24;
+        var b = 8;
+
+        function showResults() {
+            document.getElementById("results").innerHTML =  "The answer for 24 divided by 6 is " + a/b;
+        }
+    </script> 
+</html>
