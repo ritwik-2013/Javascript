@@ -70,7 +70,7 @@
                 }
             
   
-                let hours = newDate().gethours();
+                let hours = new Date().getHours();
                 let greetings;
                 if (hours < 12 ) {
                     greetings = "Good Morning";
@@ -91,10 +91,10 @@
                 }
 
                 document.getElementById("name").innerHTML = name;
-                document.getElementById("score").innerHTML = myscore + "out of" + highscore;
+                document.getElementById("score").innerHTML = myscore + " out of " + highscore;
                 document.getElementById("record").innerHTML = isTopscore;
                 document.getElementById("rank").innerHTML = rank;
-                document.getElementById("greeting").innerHTML = greeting;
+                document.getElementById("greeting").innerHTML = greetings;
                 document.getElementById("stars").innerHTML = stars;
                 document.getElementById("team").innerHTML = team;
                 document.getElementById("bonus").innerHTML = bonus;
