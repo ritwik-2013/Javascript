@@ -65,10 +65,40 @@
                 else if (myscore>=50){
                     rank= "Silver";
                 }
-                
+                else {
+                    rank= "bronze";
+                }
+            
+  
+                let hours = newDate().gethours();
+                let greetings;
+                if (hours < 12 ) {
+                    greetings = "Good Morning";
+                }
+                else if (hours < 17) {
+                    greetings = "Good Afternoon";
+                }
+                else {
+                    greetings = "Good Evening";
+                }
+
+                let stars = "";
+                let count = 0;
+
+                while (count < 5) {
+                    stars = stars + "* ";
+                    count = count + 1;
+                }
+
+                document.getElementById("name").innerHTML = name;
+                document.getElementById("score").innerHTML = myscore + "out of" + highscore;
+                document.getElementById("record").innerHTML = isTopscore;
+                document.getElementById("rank").innerHTML = rank;
+                document.getElementById("greeting").innerHTML = greeting;
+                document.getElementById("stars").innerHTML = stars;
+                document.getElementById("team").innerHTML = team;
+                document.getElementById("bonus").innerHTML = bonus;
             }
-
-
         </script>
     </body>
 </html>
