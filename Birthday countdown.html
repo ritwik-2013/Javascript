@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            birthday party countdown
+        </title>
+        <style>
+            body {
+    
+                background-color: rgb(200, 18, 18);
+                font-family: Arial, Helvetica, sans-serif;
+                font-weight: bold;
+                text-decoration: wavy;
+                text-shadow: coral;
+                color: aqua;
+            }
+
+            h1 {
+                color: chartreuse;
+            }
+
+            p {
+                color: green;
+            }
+
+            .card {
+                border: 4px dotted blue;
+                padding: 10px 20px ;
+            }
+
+            .button {
+                color: orange;
+                font-size: large;
+            }
+        </style>
+
+        <body>
+
+            <h1>countdown for your friends birthday party</h1>
+            <div id="name">Enter your name<span id="name"></span></div> <input type="text" id="username">
+           
+            <div id="card">
+                <br>
+              <button onclick="startCountdown()">Start countdown</button>
+               
+                <div id="gift idea"><span id="idea"></span></div>
+                <br>
+                <div id="transportation">Way of transport to reach venue: <span id="undefined"></span></div> 
+                <br>
+                <div id="greetings"><span id="greetings"></span></div>
+                <br>
+                <div id="name">Enter your  friends name<span id="name"></span></div> <input type="text" id="username2">
+                <br>
+                <div id="daysleft"><span id="countdown"></span></div>
+                <br>
+                <div id="countdown"><span id="countdown"></span></div>
+            
+                <script>
+                    function startCountdown(){
+                    let idea;
+                    let undefined = "null";
+               let username = document.getElementById("username").value;
+               let username2 = document.getElementById("username2").value;
+               
+                    let hour = new Date().getHours();
+                    let greetings; 
+                        if (hour<12) {
+                            greetings = "Good morning" + username
+                        }
+
+                        else if (hour<17) {
+                            greetings = "good afternoon " + username;
+
+                        }
+
+                        else {
+                            greetings = " good evening" + username;
+                        }
+                     
+                   let days = 3;
+            let message = "";
+                   if (days==0) {
+                message = "dear " + username + "your friend" + username2 +"birthday party is today"
+                   }
+                   
+                   else if (days==1) {
+                    message = "dear" + username + "your friend" + username2 + "birthday party is tommorow"
+                   }
+
+                   else {
+                    message = "dear " + username + " your friend " + username2 + " birthday party is after " +  days + " days";
+                   }
+             let countdowntext = "";
+             let day = days;
+                  while (day>=1) {
+                    countdowntext =  countdowntext + "days left: " + day + "<br>";
+                    day--;
+                  }
+
+                  countdowntext = countdowntext + "its party time!";
+                  document.getElementById("countdown").innerHTML= countdown;
+
+               
+
+                        document.getElementById("greetings").innerHTML = greetings;
+                        document.getElementById("daysleft").innerHTML = message;
+                        
+                        document.getElementById("countdown").innerHTML= countdowntext;
+                    }
+                </script>
+            </div>
+        </body>
+    </head>
+</html>
